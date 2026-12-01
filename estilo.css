@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #b89545;
+    margin: 10px;
+}
+
+header p {
+    margin: 5px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+nav a {
+    color: black;
+    margin: 10px;
+}
+
+main {
+    width: 85%;
+    margin: 40px auto;
+}
+
+h2 {
+    color: #b89545;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main p {
+    text-align: center;
+    margin: 15px;
+}
+
+.destaque {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 35px;
+}
+
+.destaque h2 {
+    color: #b89545;
+}
+
+.botao {
+    background-color: #b89545;
+    color: white;
+    padding: 10px;
+    margin: 15px;
+}
+
+.imagem-principal {
+    display: block;
+    width: 50%;
+    margin: 20px auto;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+.card {
+    width: 28%;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 50%;
+    height: 100px;
+}
+
+.card h3 {
+    color: #b89545;
+    margin: 10px;
+}
+
+.contato {
+    width: 70%;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.sobre {
+    display: flex;
+    align-items: center;
+}
+
+.sobre img {
+    width: 45%;
+    margin: 15px;
+}
+
+.sobre div {
+    width: 50%;
+}
+
+.sobre h3 {
+    color: #b89545;
+    margin: 15px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    background-color: #171717;
+}
+
+footer a {
+    color: white;
+    background-color: #b89545;
+    padding: 10px;
+    margin: 10px;
+}
